@@ -1,0 +1,251 @@
+body {
+    background-color: green;
+}
+
+.wrapper {
+    background-color: #ffffff;
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.wrapper-visible {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 1s ease-in, visibility 0s;
+}
+
+
+.parrot {
+   background-color: #fc8403;
+   height: 150px;
+   width: 80px;
+   position: absolute;
+   left: 0;
+   right: 0;
+   margin: auto;
+   top: 60px;
+   border-radius: 45px 15px;
+}
+
+.head {
+    background-color: #f03800;
+    height: 10px;
+    width: 40px;
+    position: absolute;
+    right: 0px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 15px;
+    z-index: 3;
+  
+}
+
+.wing-edge {
+    position: absolute;
+    left: 25px;
+    top: 50px;
+    height: 0;
+    width: 0;
+    transform: rotate(10deg);
+    border-bottom-right-radius: 50px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 90px solid #3274ba;
+}
+
+.head-2 {
+    background-color: #3274ba;
+    height: 15px;
+    width: 55px;
+    position: absolute;
+    right: 0px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 45px;
+}
+
+.wing-right {
+    background-color: #ffb64c;
+    height: 100px;
+    width: 55px;
+    position: absolute;
+    left: -15px;
+    top: 50px;
+    border-radius: 50px 10px;
+}
+
+.wing-edge-left {
+    position: absolute;
+    left: -7px;
+    top: 50px;
+    height: 30px;
+    width: 40px;
+    background-color: #f03800;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.wing-edge-top {
+    position: absolute;
+    left: -10px;
+    top: 100px;
+    height: 0;
+    width: 0;
+    transform: rotate(10deg);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 30px solid #3274ba;
+}
+
+.beak {
+    position: absolute;
+    height: 60px;
+    width: 60px;
+    background-color: #ffb64c;
+    z-index: -1;
+    top: 10px;
+    right: -45px;
+    border-radius: 0 55px 5px 0;
+}
+
+.beak:before {
+    position: absolute;
+    content: "";
+    background-color: #ff9100;
+    height: 25px;
+    width: 25px;
+    left: 11.5px;
+    bottom: -25px;
+    border-radius: 0 0 25px 0;
+}
+
+.branch {
+    background-color: #ffb64c;
+    height: 8px;
+    width: 210px;
+    position: absolute;
+    right: 55px;
+    bottom: 85px;
+    z-index: -7;
+}
+
+.eye {
+    background-color: #ffffff;
+    position: absolute;
+    height: 50px;
+    width: 40px;
+    right: 0;
+    top: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 10px;
+    z-index: 3;
+}
+
+.eye-inner {
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    background-color: #000000;
+    margin: auto;
+    top: 0px;
+    bottom: 0px;
+    left: 15px;
+    border-radius: 5px;
+    animation: 1s slideAndBack 1s 2 alternate; /* Name, Duration, Iteration, Direction */
+}
+
+.eye-inner-close {
+    background: linear-gradient(to bottom, #ffffff 100%,#000000 50%);
+}
+
+@keyframes slideAndBack {
+    0% {
+        left: l5px;
+    }
+    100% {
+        left: 20px; /* Move to the right edge, accounting for div width */
+    }
+}
+
+.eye-below {
+    height: 20px;
+    width: 35px;
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background-color: #000000;
+    border-bottom-left-radius: 30px;
+    z-index: 2;
+}
+
+.eye-below-2 {
+    height: 45px;
+    width: 40px;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background-color: #ffb64c;
+    border-bottom-left-radius: 40px;
+    border-top-left-radius: 10px;
+    z-index: 1;
+}
+
+.tail-1 {
+    height: 0;
+    width: 0;
+    position: absolute;
+    top: 140px;
+    left: -5px;
+    transform: rotate(45deg);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 60px solid #3274ba;
+    z-index: -5;
+}
+
+
+.tail-2 {
+    height: 0;
+    width: 0;
+    position: absolute;
+    top: 130px;
+    left: -5px;
+    transform: rotate(45deg);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 60px solid #fc5603;
+    z-index: -6;
+}
+
+
+.tail-3 {
+    height: 0;
+    width: 0;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    transform: rotate(20deg);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 100px solid #3274ba;
+    z-index: -5;
+}
+
+.leg {
+    background-color: #827653;
+    height: 35px;
+    width: 50px;
+    border-radius: 0 70px 10px 10px;
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    z-index: -2;
+}
